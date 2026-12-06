@@ -2,6 +2,10 @@
 
 Find relevant knowledge, understand the issue, and draft an evidence-based customer reply.
 
+## Live demo
+
+https://resolve-ai-pied.vercel.app
+
 ## Features
 - In-browser MiniLM sentence embeddings (384 dimensions)
 - Overlapping document chunks, cosine similarity, top-4 semantic retrieval
@@ -13,6 +17,10 @@ Requires Node 22+. Run `npm test` for retrieval tests. For development use `npx 
 
 ## Deploy
 Import this repository into Vercel, select Other framework, and configure GROQ_API_KEY as a production Secret. Optionally configure GROQ_MODEL. Never expose credentials to client-side code. See .env.example.
+
+## Verification
+
+Four automated retrieval tests cover chunk overlap, cosine similarity, zero vectors and ranking. The deployed sample flow has been manually verified through semantic retrieval and live Groq generation.
 
 ## Architecture
 Browser -> chunk text -> MiniLM vectors -> cosine retrieval -> serverless API -> Groq -> answer + original evidence. No persistent user data is stored by this prototype. See ARCHITECTURE.md for tradeoffs.
