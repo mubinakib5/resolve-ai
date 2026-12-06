@@ -5,7 +5,7 @@ Find relevant knowledge, understand the issue, and draft an evidence-based custo
 ## Features
 - In-browser MiniLM sentence embeddings (384 dimensions)
 - Overlapping document chunks, cosine similarity, top-4 semantic retrieval
-- Groq Llama generation with source-number citations
+- Groq open-weight GPT-OSS generation with source-number citations
 - Editable fictional sample data and responsive accessible interface
 
 ## Run locally
